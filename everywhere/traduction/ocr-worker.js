@@ -1,0 +1,2 @@
+/* 24/24 ONE WORLD. © 2026 Sébastien Chevrier. Tous droits réservés. Reproduction, copie ou réutilisation interdites sans autorisation écrite. */
+importScripts("https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/worker.min.js");
