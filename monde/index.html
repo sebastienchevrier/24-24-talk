@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <!-- 24/24 ONE WORLD — site vitrine (refonte du 1er nov. 2026 : langage visuel de l'application). © 2026 Sébastien Chevrier. Tous droits réservés. -->
 <title>24/24 ONE WORLD — Le monde se parle. Enfin.</title>
-<meta name="description" content="24/24 ONE WORLD : messagerie, appels, visio et traduction dans la conversation. Chacun écrit dans sa langue, l'autre lit dans la sienne." />
+<meta name="description" content="Découvrez 24/24 ONE WORLD : une plateforme de communication multilingue pour échanger plus facilement avec le monde. Testez la démonstration gratuite." />
 <meta name="theme-color" content="#07131d" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="../everywhere/logo.svg" type="image/svg+xml" />
@@ -315,6 +315,39 @@
   }
   .lim.known{margin-top:16px;}
   @media (prefers-reduced-motion:reduce){.duo.anim .cv,.duo.anim .cv small{opacity:1;transform:none;transition:none;}}
+
+/* OW-COMMERCIAL-EXPERIENCE-2026-12-02 — design et conversion, moteurs inchangés */
+:root{--ow-glow:rgba(111,240,192,.19);--ow-panel:rgba(10,25,37,.82)}
+.top{background:rgba(5,13,21,.88);border-bottom-color:rgba(111,240,192,.15);box-shadow:0 8px 32px rgba(0,0,0,.12)}
+.top .wrap{height:76px}.brand .nm b{letter-spacing:.035em}
+.hero{padding:68px 0 52px;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;inset:10px 2% 20px;border:1px solid rgba(111,240,192,.10);border-radius:34px;background:linear-gradient(115deg,rgba(13,34,48,.70),rgba(7,19,29,.18) 58%,rgba(17,58,50,.18));box-shadow:0 28px 80px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.035)}
+.hero .wrap{gap:36px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid rgba(111,240,192,.28);border-radius:999px;background:rgba(111,240,192,.06);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(46px,6.8vw,82px);letter-spacing:-.045em;line-height:.99}
+.sig{font-size:clamp(19px,2.1vw,23px);color:#eafff6;margin:20px 0 10px}
+.lead{font-size:clamp(17px,1.8vw,21px);line-height:1.62;max-width:34em;color:#c7dbe4}
+.ctas{gap:12px}.btn{transition:transform .2s,box-shadow .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn.orange{background:linear-gradient(110deg,#8af5ce,#48d9a8);color:#05251c;box-shadow:0 12px 32px rgba(65,218,165,.23)}
+.btn.green{box-shadow:0 12px 32px rgba(65,218,165,.23)}.btn.big{min-height:58px;padding-inline:25px}
+.chips{gap:8px;margin-top:24px}.chips li{background:rgba(8,24,33,.68);border-color:rgba(111,240,192,.18);font-size:13px}
+.globe-box{filter:drop-shadow(0 20px 45px rgba(0,0,0,.22))}
+.hello{box-shadow:0 16px 42px rgba(0,0,0,.24);background:rgba(8,22,32,.92)}
+section{padding:58px 0}section .kicker{letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h2{letter-spacing:-.035em}.sub{line-height:1.65}
+.demo{background:linear-gradient(130deg,rgba(27,105,82,.24),rgba(10,27,40,.94) 64%);border-color:rgba(111,240,192,.24);box-shadow:0 24px 70px rgba(0,0,0,.2);padding:clamp(22px,3vw,36px)}
+.demo .box{background:rgba(4,12,19,.82);border-color:rgba(111,240,192,.16);box-shadow:0 16px 44px rgba(0,0,0,.22)}.play{background:rgba(111,240,192,.08)}
+.card,.model .col,.aud div{border-color:rgba(160,205,220,.15);background:linear-gradient(155deg,rgba(15,34,48,.96),rgba(7,18,28,.98));box-shadow:0 16px 40px rgba(0,0,0,.19)}
+.card{padding:22px 19px}.card h3{letter-spacing:-.02em}
+a.card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(0,0,0,.28);border-color:rgba(111,240,192,.42)}
+.sq{box-shadow:inset 0 1px rgba(255,255,255,.05),0 8px 22px rgba(0,0,0,.18)}
+#hotels{padding-top:66px;padding-bottom:66px}
+#hotels .reveal{padding:clamp(22px,4vw,40px);border:1px solid rgba(111,240,192,.24);border-radius:28px;background:radial-gradient(500px 220px at 90% 0,rgba(111,240,192,.13),transparent 75%),linear-gradient(135deg,rgba(13,38,47,.92),rgba(7,18,28,.98));box-shadow:0 24px 70px rgba(0,0,0,.2)}
+#hotels .btn{margin-top:14px}#confiance .checks li{background:rgba(11,28,40,.72);border-color:rgba(160,205,220,.13)}
+.conv a{background:rgba(111,240,192,.04)}footer{border-top-color:rgba(160,205,220,.12)}
+@media(max-width:900px){.hero{padding:34px 0 38px}.hero::before{inset:0 10px 12px}.hero .wrap{gap:18px}}
+@media(max-width:640px){.hero{padding:26px 0 34px}.hero::before{border-radius:24px}.hero .wrap{grid-template-columns:1fr}.globe-box{max-width:390px}.ctas .btn{width:100%}.chips{gap:7px}.chips li{font-size:12px;padding:6px 10px}section{padding:42px 0}.demo{padding:18px;border-radius:22px}.demo .box{padding:14px}}
+@media(prefers-reduced-motion:reduce){.btn,.card{transition:none}}
+
 </style>
 <!-- Travelpayouts Drive (offres de voyage partenaires, site vitrine seulement) -->
 <script data-cfasync="false" data-no-defer="1" data-cmp-ab="2">!function(){var t=document.createElement("script");t.async=1,t.setAttribute("data-cmp-ab","2"),t.src="https://tp-em.com/NTkyNjEw.js?t=592610",document.head.appendChild(t)}();</script>
@@ -364,12 +397,12 @@
       <span class="eyebrow">Réseau indépendant, libre</span>
       <h1><span>Le monde</span> <span>se parle.</span> <span>Enfin.</span></h1>
       <p class="sig">Parlez votre langue. L'autre lit la sienne.</p>
-      <p class="lead">Messages, appels, visio et conversations face à face, traduits en direct dans 112 langues.</p>
+      <p class="lead">Écrivez, appelez et échangez face à face avec des personnes qui parlent une autre langue. ONE WORLD vous aide à vous comprendre grâce à la traduction automatique.</p>
       <div class="ctas">
         <a class="btn orange big" href="../" data-ow-primary><svg aria-hidden="true"><use href="#i-down"/></svg><span>Installer l'application gratuite</span></a>
         <a class="btn ghost big" href="#demo"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Démo sans compte</span></a>
       </div>
-      <ul class="chips"><li>Gratuit pour les particuliers</li><li>112 langues</li><li>Sans publicité intrusive</li><li>Sans carte bancaire</li></ul>
+      <ul class="chips"><li>Gratuit pour commencer</li><li>112 langues proposées</li><li>Démo sans compte</li><li>Sans carte bancaire</li></ul>
       <p class="auto" id="autoTr" hidden>Traduction automatique</p>
     </div>
     <div class="globe-box">
