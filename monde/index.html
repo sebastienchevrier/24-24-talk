@@ -375,6 +375,42 @@ a.card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(0,0,0,.28);b
 .card{box-shadow:0 10px 24px rgba(0,0,0,.15)}
 a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
 
+
+/* OW-HERO-REFERENCE-2026-12-03 — hiérarchie visuelle alignée sur la maquette fournie */
+.hero{padding:42px 0 34px;min-height:500px;display:flex;align-items:center;overflow:hidden}
+.hero::before{inset:0 0 12px;border-radius:0 0 28px 28px;background:linear-gradient(90deg,rgba(3,18,24,.98) 0%,rgba(3,18,24,.88) 39%,rgba(3,18,24,.16) 100%),radial-gradient(ellipse at 74% 44%,rgba(18,180,139,.18),transparent 48%);border:0;border-bottom:1px solid rgba(111,240,192,.18);box-shadow:none}
+.hero .wrap{position:relative;z-index:1;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:center}
+.hero h1{max-width:680px;font-size:clamp(48px,6.1vw,78px);line-height:.98;letter-spacing:-.05em}
+.hero h1 span{display:block}
+.hero h1 .mint-word{color:#6ff0c0}
+.hero .lead{max-width:31em;margin:18px 0 16px;font-size:clamp(17px,1.55vw,20px);line-height:1.42;color:#edf7f8}
+.hero-features{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;padding:0;margin:18px 0 22px}
+.hero-features li{display:flex;align-items:center;gap:14px;color:#f2fbff;font-size:17px;font-weight:650}
+.hero-features svg{width:28px;height:28px;flex:none;color:#35e8a7;stroke:currentColor}
+.hero .ctas{gap:12px}
+.hero .btn.big{min-height:54px;padding:14px 22px;font-size:16px}
+.hero .chips{margin-top:17px}
+.hero .globe-box{max-width:620px;transform:scale(1.08);filter:drop-shadow(0 22px 40px rgba(0,0,0,.24))}
+.hero .earth{left:6%;top:7%;width:88%;filter:saturate(1.22) brightness(1.12);box-shadow:0 0 0 1px rgba(111,240,192,.4),0 0 52px rgba(34,220,170,.25)}
+.hero .hello{bottom:4%;left:0;inset-inline-start:0}
+@media(max-width:860px){
+ .hero{min-height:0;padding:32px 0 28px}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:4px}
+ .hero .globe-box{max-width:420px;transform:none;margin:0 auto -12px}
+ .hero::before{background:linear-gradient(180deg,rgba(3,18,24,.98),rgba(3,18,24,.82) 48%,rgba(3,18,24,.4))}
+}
+@media(max-width:560px){
+ .hero{padding:26px 0 22px}
+ .hero h1{font-size:clamp(42px,11vw,58px)}
+ .hero .lead{font-size:16px;line-height:1.45}
+ .hero-features{gap:9px;margin:16px 0 20px}
+ .hero-features li{font-size:15px}
+ .hero-features svg{width:25px;height:25px}
+ .hero .ctas{display:grid;grid-template-columns:1fr}
+ .hero .ctas .btn{width:100%}
+ .hero .chips li{font-size:11.5px}
+}
+
 </style>
 <!-- Travelpayouts Drive (offres de voyage partenaires, site vitrine seulement) -->
 <script data-cfasync="false" data-no-defer="1" data-cmp-ab="2">!function(){var t=document.createElement("script");t.async=1,t.setAttribute("data-cmp-ab","2"),t.src="https://tp-em.com/NTkyNjEw.js?t=592610",document.head.appendChild(t)}();</script>
@@ -421,15 +457,20 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
 <main>
   <section class="hero"><div class="wrap">
     <div>
-      <span class="eyebrow">Réseau indépendant, libre</span>
-      <h1><span>Le monde</span> <span>se parle.</span> <span>Enfin.</span></h1>
-      <p class="sig">Parlez votre langue. L'autre lit la sienne.</p>
-      <p class="lead">Écrivez, appelez et échangez face à face avec des personnes qui parlent une autre langue. ONE WORLD vous aide à vous comprendre grâce à la traduction automatique.</p>
+      <span class="eyebrow">24/24 ONE WORLD · COMMUNICATION MULTILINGUE</span>
+      <h1><span>Communiquez</span> <span class="mint-word">sans frontières.</span></h1>
+      <p class="lead">La plateforme multilingue qui rapproche les personnes, les voyageurs et les professionnels dans le monde entier.</p>
+      <ul class="hero-features">
+        <li><svg aria-hidden="true"><use href="#i-msg"/></svg><span>Messagerie traduite</span></li>
+        <li><svg aria-hidden="true"><use href="#i-tel"/></svg><span>Appels multilingues</span></li>
+        <li><svg aria-hidden="true"><use href="#i-cam"/></svg><span>Visioconférences traduites</span></li>
+        <li><svg aria-hidden="true"><use href="#i-scan"/></svg><span>Scan de documents et traduction</span></li>
+      </ul>
       <div class="ctas">
-        <a class="btn orange big" href="../" data-ow-primary><svg aria-hidden="true"><use href="#i-down"/></svg><span>Installer l'application gratuite</span></a>
-        <a class="btn ghost big" href="#demo"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Démo sans compte</span></a>
+        <a class="btn orange big" href="#demo"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Essayer la démonstration</span></a>
+        <a class="btn ghost big" href="#tout"><span>Découvrir ONE WORLD</span></a>
       </div>
-      <ul class="chips"><li>Gratuit pour commencer</li><li>112 langues proposées</li><li>Démo sans compte</li><li>Sans carte bancaire</li></ul>
+      <ul class="chips"><li>Gratuit pour commencer</li><li>112 langues proposées</li><li>Démo sans compte</li></ul>
       <p class="auto" id="autoTr" hidden>Traduction automatique</p>
     </div>
     <div class="globe-box">
