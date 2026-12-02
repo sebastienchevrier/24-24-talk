@@ -14,7 +14,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="24/24 ONE WORLD" />
 <meta property="og:title" content="24/24 ONE WORLD — Le monde se parle. Enfin." />
-<meta property="og:description" content="Messages, appels et conversations traduits : chacun parle au monde dans sa propre langue." />
+<meta property="og:description" content="Messagerie, appels, visioconférence et scan de documents : découvrez une plateforme de communication multilingue. Les capacités varient selon les langues." />
 <meta property="og:image" content="https://talk-24-24-lab.github.io/24-24-talk/one-world-apercu.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
@@ -348,6 +348,33 @@ a.card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(0,0,0,.28);b
 @media(max-width:640px){.hero{padding:26px 0 34px}.hero::before{border-radius:24px}.hero .wrap{grid-template-columns:1fr}.globe-box{max-width:390px}.ctas .btn{width:100%}.chips{gap:7px}.chips li{font-size:12px;padding:6px 10px}section{padding:42px 0}.demo{padding:18px;border-radius:22px}.demo .box{padding:14px}}
 @media(prefers-reduced-motion:reduce){.btn,.card{transition:none}}
 
+
+/* OW-SCAN-FEATURE — section dédiée au parcours documentaire, sans prétendre à un OCR ou à une mise en page garantis */
+.scan-feature{padding-top:48px;padding-bottom:58px}
+.scan-feature>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.scan-copy .sub{max-width:34em}
+.scan-detail{max-width:36em;color:var(--muted);margin:16px 0 22px}
+.scan-visual{min-height:250px;display:flex;align-items:center;justify-content:center;gap:14px;padding:26px;border:1px solid rgba(111,240,192,.18);border-radius:24px;background:linear-gradient(145deg,rgba(13,31,45,.92),rgba(5,13,21,.92))}
+.scan-paper,.scan-result{position:relative;width:min(42%,190px);min-height:190px;padding:16px 13px;border:1px solid rgba(160,205,220,.2);border-radius:14px;background:#f3f7f5;color:#173044;box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.scan-paper-head{display:flex;align-items:center;gap:7px;margin-bottom:20px;font-size:10px;font-weight:900;letter-spacing:.08em;color:#31566a}
+.scan-paper-head svg{width:20px;height:20px;color:#178e70}
+.scan-line{height:5px;width:78%;margin:11px 0;border-radius:9px;background:#c4d2d7}
+.scan-line.wide{width:100%}.scan-line.medium{width:58%}
+.scan-mark{height:28px;margin:14px 0;border-radius:6px;background:rgba(79,224,176,.18);border:1px solid rgba(23,142,112,.3)}
+.scan-corners{position:absolute;inset:8px;border:2px solid #35c99a;border-radius:8px;pointer-events:none}
+.scan-arrow{font-size:28px;color:var(--mint);font-weight:800}
+.scan-result{background:linear-gradient(160deg,#102b32,#0b1a26);color:var(--ink);border-color:rgba(111,240,192,.35)}
+.scan-result-label{display:block;color:var(--mint);font-size:9px;font-weight:900;letter-spacing:.08em;margin-bottom:15px}
+.scan-result strong{display:block;font-size:17px;margin-bottom:18px}
+.scan-result .scan-line{background:rgba(220,240,245,.25)}
+.scan-language{display:block;margin-top:18px;color:#b9ccd6;font-size:9px;line-height:1.4}
+@media(max-width:760px){.scan-feature>.wrap{grid-template-columns:1fr}.scan-visual{min-height:220px;padding:18px}.scan-paper,.scan-result{width:42%;min-height:175px}}
+@media(prefers-reduced-motion:reduce){.scan-feature .reveal{opacity:1;transform:none}}
+/* Allègement des effets : priorité au contenu et aux démonstrations */
+.hero::before{box-shadow:0 18px 48px rgba(0,0,0,.14),inset 0 1px rgba(255,255,255,.025)}
+.card{box-shadow:0 10px 24px rgba(0,0,0,.15)}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
+
 </style>
 <!-- Travelpayouts Drive (offres de voyage partenaires, site vitrine seulement) -->
 <script data-cfasync="false" data-no-defer="1" data-cmp-ab="2">!function(){var t=document.createElement("script");t.async=1,t.setAttribute("data-cmp-ab","2"),t.src="https://tp-em.com/NTkyNjEw.js?t=592610",document.head.appendChild(t)}();</script>
@@ -466,6 +493,34 @@ a.card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(0,0,0,.28);b
     </ul>
     <p class="reveal"><a class="go" href="pro/">Découvrir l'offre Pro</a></p>
   </div></section>
+
+  <section id="scan-documents" class="scan-feature">
+    <div class="wrap">
+      <div class="scan-copy reveal">
+        <p class="kicker">PAPIER</p>
+        <h2>Le monde entier, dans votre poche.</h2>
+        <p class="sub">Photographiez une lettre ou une ordonnance : lisez-la dans votre langue.</p>
+        <p class="scan-detail">Un menu, une information touristique ou un document utile : retrouvez le parcours ONE WORLD SCAN directement dans l'application.</p>
+        <a class="btn green" href="../everywhere/#/everywhere/papier" aria-label="Ouvrir ONE WORLD SCAN">Ouvrir ONE WORLD SCAN</a>
+      </div>
+      <div class="scan-visual reveal" aria-label="Illustration du scan de document">
+        <div class="scan-paper">
+          <div class="scan-paper-head"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>DOCUMENT</span></div>
+          <div class="scan-line wide"></div><div class="scan-line"></div><div class="scan-line medium"></div>
+          <div class="scan-mark"></div>
+          <div class="scan-line wide"></div><div class="scan-line medium"></div><div class="scan-line"></div>
+          <span class="scan-corners" aria-hidden="true"></span>
+        </div>
+        <div class="scan-arrow" aria-hidden="true">→</div>
+        <div class="scan-result">
+          <span class="scan-result-label">ONE WORLD SCAN</span>
+          <strong>Traduction</strong>
+          <div class="scan-line wide"></div><div class="scan-line medium"></div><div class="scan-line wide"></div>
+          <span class="scan-language">FR · EN · autres langues disponibles</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="tout"><div class="wrap">
     <div class="reveal">
