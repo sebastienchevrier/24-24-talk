@@ -315,6 +315,32 @@
   }
   .lim.known{margin-top:16px;}
   @media (prefers-reduced-motion:reduce){.duo.anim .cv,.duo.anim .cv small{opacity:1;transform:none;transition:none;}}
+
+  /* Maquette du 3 déc. 2026 (Sébastien) : photo d'accueil, bandeau des publics, cartes photo, bandeau final avec voyageur */
+  h1 span:last-child{color:var(--mint);}
+  .hero-ph{margin:0;position:relative;justify-self:end;width:100%;max-width:600px;border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);}
+  .hero-ph img{display:block;width:100%;height:auto;}
+  .hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,transparent 22%),linear-gradient(0deg,rgba(7,19,29,.55),transparent 30%);pointer-events:none;}
+  .publics{border-block:1px solid var(--line);background:rgba(13,31,45,.55);}
+  .publics .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
+  .publics a{display:flex;align-items:center;justify-content:center;gap:12px;min-height:76px;padding:12px 10px;color:#e8f6fb;font-weight:800;font-size:16px;text-decoration:none;}
+  .publics a+a{border-inline-start:1px solid var(--line);}
+  .publics a:hover,.publics a:focus-visible{color:var(--mint);}
+  .publics svg{width:30px;height:30px;color:var(--mint);flex:none;}
+  .apport-t{text-align:center;margin-bottom:26px;}
+  .apport{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+  .ph-card{background:var(--card);border:1px solid var(--line2);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;}
+  .ph-card img{display:block;width:100%;aspect-ratio:6/5;object-fit:cover;}
+  .ph-card div{padding:16px 18px 20px;}
+  .ph-card h3{display:flex;align-items:center;gap:10px;font-size:19px;margin:0 0 8px;}
+  .ph-card h3 svg{width:28px;height:28px;color:var(--mint);flex:none;}
+  .ph-card p{margin:0;color:#c4d6e0;}
+  .final{position:relative;overflow:hidden;}
+  .final-ph{width:220px;height:170px;object-fit:cover;border-radius:18px;}
+  @media (max-width:860px){.hero-ph{justify-self:center;max-width:520px;}.hero-ph::after{background:linear-gradient(0deg,rgba(7,19,29,.55),transparent 30%);}
+    .publics .wrap{grid-template-columns:repeat(2,minmax(0,1fr));}.publics a:nth-child(3){border-inline-start:0;}.publics a:nth-child(n+3){border-top:1px solid var(--line);}
+    .apport{grid-template-columns:minmax(0,1fr);}.final-ph{width:100%;height:auto;aspect-ratio:3/2;}}
+  @media (max-width:430px){.publics a{font-size:14.5px;gap:8px;}.publics svg{width:24px;height:24px;}}
 </style>
 <!-- Travelpayouts Drive (offres de voyage partenaires, site vitrine seulement) -->
 <script data-cfasync="false" data-no-defer="1" data-cmp-ab="2">!function(){var t=document.createElement("script");t.async=1,t.setAttribute("data-cmp-ab","2"),t.src="https://tp-em.com/NTkyNjEw.js?t=592610",document.head.appendChild(t)}();</script>
@@ -366,23 +392,28 @@
       <p class="sig">Parlez votre langue. L'autre lit la sienne.</p>
       <p class="lead">Messages, appels, visio et conversations face à face, traduits en direct dans 112 langues.</p>
       <div class="ctas">
-        <a class="btn orange big" href="../" data-ow-primary><svg aria-hidden="true"><use href="#i-down"/></svg><span>Installer l'application gratuite</span></a>
+        <a class="btn green big" href="../" data-ow-primary><svg aria-hidden="true"><use href="#i-down"/></svg><span>Installer l'application gratuite</span></a>
         <a class="btn ghost big" href="#demo"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Démo sans compte</span></a>
       </div>
       <ul class="chips"><li>Gratuit pour les particuliers</li><li>112 langues</li><li>Sans publicité intrusive</li><li>Sans carte bancaire</li></ul>
       <p class="auto" id="autoTr" hidden>Traduction automatique</p>
     </div>
-    <div class="globe-box">
-      <img class="earth" src="../globe-filigrane.webp" alt="" width="597" height="549" decoding="async" fetchpriority="high" />
-      <canvas id="globe" aria-hidden="true"></canvas>
-      <div class="cities" id="cities"></div>
-      <div class="hello" id="hello">
-        <p><span class="city notranslate" translate="no" id="helloCity" hidden></span><b id="helloWord">Bonjour</b> · <span id="helloLang">français</span></p>
-        <a class="try" id="helloTry" href="#demo"><span>Essayer</span> <svg aria-hidden="true"><use href="#i-play"/></svg></a>
-        <button class="pz" id="helloPause" type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg></button>
-      </div>
-      <p class="hint">Touchez une ville du globe</p>
-      <p class="sr" id="cityLive" aria-live="polite"></p>
+    <figure class="hero-ph"><img src="img/accueil.webp" alt="" width="519" height="484" decoding="async" fetchpriority="high" /></figure>
+  </div></section>
+
+  <nav class="publics" aria-label="Pour qui ?"><div class="wrap">
+    <a href="#hotels"><svg aria-hidden="true"><use href="#i-case"/></svg><span>Tourisme international</span></a>
+    <a href="#demo"><svg aria-hidden="true"><use href="#i-plane"/></svg><span>Voyageurs</span></a>
+    <a href="pro/"><svg aria-hidden="true"><use href="#i-grid"/></svg><span>Entreprises</span></a>
+    <a href="#conversation"><svg aria-hidden="true"><use href="#i-people"/></svg><span>Particuliers</span></a>
+  </div></nav>
+
+  <section id="apport"><div class="wrap">
+    <h2 class="apport-t reveal">Tout en un, pour un monde sans frontière</h2>
+    <div class="apport">
+      <article class="ph-card reveal"><img src="img/messagerie.webp" alt="" width="308" height="256" loading="lazy" decoding="async" /><div><h3><svg aria-hidden="true"><use href="#i-msg"/></svg><span>Messagerie</span></h3><p>Vous écrivez dans votre langue, l'autre lit dans la sienne.</p></div></article>
+      <article class="ph-card reveal"><img src="img/scan.webp" alt="" width="318" height="256" loading="lazy" decoding="async" /><div><h3><svg aria-hidden="true"><use href="#i-scan"/></svg><span>Tout comprendre</span></h3><p>Photographiez un papier, un panneau ou un menu : lisez-le dans votre langue.</p></div></article>
+      <article class="ph-card reveal"><img src="img/partout.webp" alt="" width="312" height="256" loading="lazy" decoding="async" /><div><h3><svg aria-hidden="true"><use href="#i-globe"/></svg><span>Rien à installer pour commencer</span></h3><p>Elle s'ouvre dans le navigateur et s'installe d'un geste sur le téléphone.</p></div></article>
     </div>
   </div></section>
 
@@ -461,7 +492,18 @@
   <section id="langues"><div class="wrap langs">
     <div class="reveal">
       <p class="kicker">112 langues</p>
-      <div class="big112 notranslate" translate="no" aria-hidden="true">112</div>
+    <div class="globe-box">
+      <img class="earth" src="../globe-filigrane.webp" alt="" width="597" height="549" decoding="async" loading="lazy" />
+      <canvas id="globe" aria-hidden="true"></canvas>
+      <div class="cities" id="cities"></div>
+      <div class="hello" id="hello">
+        <p><span class="city notranslate" translate="no" id="helloCity" hidden></span><b id="helloWord">Bonjour</b> · <span id="helloLang">français</span></p>
+        <a class="try" id="helloTry" href="#demo"><span>Essayer</span> <svg aria-hidden="true"><use href="#i-play"/></svg></a>
+        <button class="pz" id="helloPause" type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg></button>
+      </div>
+      <p class="hint">Touchez une ville du globe</p>
+      <p class="sr" id="cityLive" aria-live="polite"></p>
+    </div>
       <h2>112 langues proposées</h2>
       <p class="sub">Des plus parlées aux plus rares, chacun peut choisir la sienne.</p>
     </div>
@@ -513,7 +555,7 @@
 
   <section><div class="wrap">
     <div class="final reveal">
-      <span class="ico" aria-hidden="true"><svg><use href="#i-people"/></svg></span>
+      <img class="final-ph" src="img/voyageur.webp" alt="" width="438" height="300" loading="lazy" decoding="async" />
       <div><h2 data-k="Rejoindre {OW}">Rejoindre <span translate="no" class="notranslate">24/24 ONE WORLD</span></h2><p>Participez à un monde plus ouvert, plus humain et plus connecté.</p></div>
       <a class="btn green big" href="../"><svg aria-hidden="true"><use href="#i-add"/></svg><span>Créer mon compte gratuitement</span></a>
     </div>
