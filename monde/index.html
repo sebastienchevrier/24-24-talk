@@ -460,6 +460,31 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
 @media(max-width:860px){.hero .globe-box{max-width:360px}.scan-feature .wrap{gap:22px}}
 @media(max-width:560px){.hero{padding:26px 0 22px}.hero h1{font-size:clamp(38px,9.5vw,52px)}.hero .ctas{display:grid;grid-template-columns:1fr}.hero-reassurance{font-size:12.5px}.benefit-list{gap:13px}.benefit h3{font-size:16px}.benefit p{font-size:14px}.scan-visual{padding:18px 12px}}
 
+
+/* OW-VISUAL-BUILD-2026-12-03 — assets originaux intégrés à la vitrine */
+.hero .globe-box{width:100%;max-width:660px;aspect-ratio:1.1;overflow:visible;border-radius:28px;isolation:isolate}
+.hero .hero-hotel-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:26px;border:1px solid rgba(111,240,192,.3);box-shadow:0 24px 58px rgba(0,0,0,.32)}
+.hero .globe-box::after{content:"";position:absolute;inset:0;border-radius:26px;background:linear-gradient(90deg,rgba(4,20,27,.2),transparent 40%,rgba(4,20,27,.08));pointer-events:none}
+.hero .earth{z-index:2;left:auto;right:4%;top:4%;width:26%;opacity:.9;box-shadow:0 0 0 1px rgba(111,240,192,.28),0 0 20px rgba(34,220,170,.12)}
+.hero #globe{z-index:3;opacity:.38;pointer-events:none}
+.hero .cities{z-index:4}
+.hero .hello{z-index:5;left:3%;bottom:3%;max-width:90%;background:rgba(5,20,29,.88);border-color:rgba(111,240,192,.35)}
+.hero .hint{display:none}
+.use-case{position:relative;overflow:hidden;background-color:#0d1f2d;background-size:cover;background-position:center;min-height:205px}
+.use-case.hotel{background-image:linear-gradient(180deg,rgba(4,15,20,.02) 0%,rgba(4,15,20,.3) 36%,rgba(4,15,20,.94) 100%),url("visuels/hero-hotel.svg")}
+.use-case.travel{background-image:linear-gradient(180deg,rgba(4,15,20,.02) 0%,rgba(4,15,20,.25) 35%,rgba(4,15,20,.94) 100%),url("visuels/closing-traveler.svg")}
+.use-case.business{background-image:linear-gradient(180deg,rgba(4,15,20,.02) 0%,rgba(4,15,20,.3) 36%,rgba(4,15,20,.94) 100%),url("visuels/benefit-devices.svg")}
+.use-case.daily{background-image:linear-gradient(180deg,rgba(4,15,20,.02) 0%,rgba(4,15,20,.3) 36%,rgba(4,15,20,.94) 100%),url("visuels/benefit-chat.svg")}
+.use-case-icon{background:rgba(3,19,25,.72);border:1px solid rgba(111,240,192,.24)}
+.benefit-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
+.benefit-shot{margin:0;overflow:hidden;border:1px solid rgba(111,240,192,.22);border-radius:18px;background:#0d1f2d;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.benefit-shot:first-child{grid-column:1/-1}
+.benefit-shot img{display:block;width:100%;height:auto;aspect-ratio:700/430;object-fit:cover}
+.benefit-shot figcaption{padding:9px 12px;color:#d9f5ea;font-size:12px;font-weight:700}
+.final{position:relative;overflow:hidden;background-image:linear-gradient(90deg,rgba(5,18,27,.16),rgba(5,18,27,.94) 44%,rgba(5,18,27,.96)),url("visuels/closing-traveler.svg");background-size:cover;background-position:center;border-color:rgba(111,240,192,.42)}
+@media(max-width:860px){.hero .globe-box{max-width:600px;aspect-ratio:1.25}.benefit-gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero .globe-box{aspect-ratio:1.05;border-radius:20px}.hero .hero-hotel-image{border-radius:20px}.hero .earth{width:22%;right:3%;top:3%}.hero .hello{left:2%;bottom:2%;padding:7px 10px}.use-case{min-height:160px}.benefit-gallery{gap:9px}.benefit-shot{border-radius:14px}.benefit-shot figcaption{font-size:11px;padding:8px}.final{background-image:linear-gradient(180deg,rgba(5,18,27,.42),rgba(5,18,27,.94) 45%,rgba(5,18,27,.98)),url("visuels/closing-traveler.svg")}}
+
 </style>
 <!-- Travelpayouts Drive (offres de voyage partenaires, site vitrine seulement) -->
 <script data-cfasync="false" data-no-defer="1" data-cmp-ab="2">!function(){var t=document.createElement("script");t.async=1,t.setAttribute("data-cmp-ab","2"),t.src="https://tp-em.com/NTkyNjEw.js?t=592610",document.head.appendChild(t)}();</script>
@@ -517,6 +542,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
       <p class="auto" id="autoTr" hidden>Traduction automatique</p>
     </div>
     <div class="globe-box">
+      <img class="hero-hotel-image" src="visuels/hero-hotel.svg" alt="Accueil hôtelier : une réceptionniste échange avec un voyageur équipé de ONE WORLD" width="1100" height="760" fetchpriority="high" decoding="async" />
       <img class="earth" src="../globe-filigrane.webp" alt="" width="597" height="549" decoding="async" fetchpriority="high" />
       <canvas id="globe" aria-hidden="true"></canvas>
       <div class="cities" id="cities"></div>
@@ -601,23 +627,11 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
           <article class="benefit"><span class="benefit-no">03</span><div><h3>Prêt pour les pros comme les voyageurs</h3><p>Retrouvez les espaces de communication ONE WORLD sur mobile et ordinateur.</p></div></article>
         </div>
       </div>
-      <div class="scan-visual reveal" aria-hidden="true">
-        <div class="scan-paper">
-          <div class="scan-paper-head"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>DOCUMENT</span></div>
-          <div class="scan-line wide"></div><div class="scan-line"></div><div class="scan-line medium"></div>
-          <div class="scan-mark"></div>
-          <div class="scan-line wide"></div><div class="scan-line medium"></div><div class="scan-line"></div>
-          <span class="scan-corners" aria-hidden="true"></span>
-        </div>
-        <div class="scan-arrow" aria-hidden="true">→</div>
-        <div class="scan-result">
-          <span class="scan-result-label">APERÇU ILLUSTRATIF</span>
-          <strong>Document traduit</strong>
-          <div class="scan-line wide"></div><div class="scan-line medium"></div><div class="scan-line wide"></div>
-          <span class="scan-language">Exemple visuel · résultat selon la langue</span>
-        </div>
-      </div>
-    </div>
+      <div class="benefit-gallery reveal" aria-label="Illustrations des usages ONE WORLD">
+        <figure class="benefit-shot"><img src="visuels/benefit-chat.svg" alt="Illustration d'une conversation avec traduction" width="700" height="430" loading="lazy" /><figcaption>Une conversation, deux langues</figcaption></figure>
+        <figure class="benefit-shot"><img src="visuels/benefit-scan.svg" alt="Illustration du parcours de scan d'un document" width="700" height="430" loading="lazy" /><figcaption>Le parcours ONE WORLD SCAN</figcaption></figure>
+        <figure class="benefit-shot"><img src="visuels/benefit-devices.svg" alt="ONE WORLD présenté sur ordinateur et téléphone" width="700" height="430" loading="lazy" /><figcaption>Mobile et ordinateur</figcaption></figure>
+      </div>   </div>
   </section>
 
   <section id="tout"><div class="wrap">
