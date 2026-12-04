@@ -1,2 +1,16 @@
-/* 24/24 ONE WORLD. © 2026 Sébastien Chevrier. Tous droits réservés. Reproduction, copie ou réutilisation interdites sans autorisation écrite. */
-var CACHE="stats2424-v4",SDK="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js",SHELL=["./","manifest.json","icon-192.png","icon-512.png",SDK];self.addEventListener("install",(function(n){n.waitUntil(caches.open(CACHE).then((function(n){return n.addAll(SHELL)})).catch((function(){})).then((function(){return self.skipWaiting()})))})),self.addEventListener("activate",(function(n){n.waitUntil(caches.keys().then((function(n){return Promise.all(n.filter((function(n){return n!==CACHE})).map((function(n){return caches.delete(n)})))})).then((function(){return self.clients.claim()})))})),self.addEventListener("fetch",(function(n){var e=n.request;if("GET"===e.method){var t=new URL(e.url),i=t.origin===location.origin&&0===t.pathname.indexOf("/24-24-talk/gestion/"),c=t.href===SDK;(i||c)&&n.respondWith(fetch(e).then((function(n){if(n&&n.ok){var t=n.clone();caches.open(CACHE).then((function(n){n.put(e,t)}))}return n})).catch((function(){return caches.match(e,{ignoreSearch:!0}).then((function(n){return n||("navigate"===e.mode?caches.match("./").then((function(n){return n||Response.error()})):Response.error())}))})))}}));
+// 24/24 ONE WORLD a déménagé sur https://oneworld2424.github.io/ : ce service efface l'ancien cache et se retire.
+self.addEventListener("install", function () { self.skipWaiting(); });
+self.addEventListener("activate", function (e) {
+  e.waitUntil((async function () {
+    try { var ks = await caches.keys(); await Promise.all(ks.map(function (k) { return caches.delete(k); })); } catch (x) {}
+    try { await self.registration.unregister(); } catch (x) {}
+    try {
+      var cs = await self.clients.matchAll({ type: "window" });
+      cs.forEach(function (c) {
+        var u = new URL(c.url);
+        var p = u.pathname.replace(/^\/24-24-talk(?=\/|$)/, "") || "/";
+        c.navigate("https://oneworld2424.github.io" + p + u.search + u.hash);
+      });
+    } catch (x) {}
+  })());
+});
