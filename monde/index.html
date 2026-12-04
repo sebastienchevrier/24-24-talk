@@ -286,6 +286,9 @@
   }
   @media (max-width:430px){.top .btn svg,.lang svg{display:none;} .top .btn{padding:10px 14px;min-height:44px;} .brand{gap:9px;} .ring{width:40px;height:40px;} .brand .nm b{font-size:15px;} .brand .nm i{font-size:10px;letter-spacing:.2em;}}
   @media (max-width:350px){.brand .nm{display:none;}}
+  /* 4 déc. 2026 : l'en-tête ne déborde plus quand le bouton est long (allemand, WebKit) : le nom de marque cède la place. */
+  .brand{min-width:0;overflow:hidden;} .tr{flex-shrink:0;}
+  @media (max-width:400px){.top .wrap{gap:6px;} .tr{gap:5px;} .lang{padding:8px 9px;} .brand{gap:6px;} .ring{width:34px;height:34px;} .brand .nm b{font-size:14px;} .brand .nm i{letter-spacing:.04em;} .top .btn{padding:10px 11px;font-size:14px;} .tarif-m{padding:0 9px;}}
   @media (min-width:561px){.top .btn .short{display:none;}}
   @media (max-width:560px){.top .btn .short{display:inline;}}
   /* 2 déc. 2026 : conversation animée, familles d'espaces, hôtels */
